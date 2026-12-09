@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm Radar!
 
-<!--
-**RadarCoyote/RadarCoyote** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux enthusiast · Independent infrastructure lab operator · Open-source developer**
 
-Here are some ideas to get you started:
+I build, maintain and troubleshoot Linux infrastructure through **CryptidWorks**, my independent technical lab focused on practical systems engineering, security and self-hosted services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### CryptidWorks
+
+[**Explore my technical portfolio →**](https://portfolio.cryptidworks.net)
+
+### Technical focus
+
+- **Linux:** Rocky Linux, CachyOS, Fedora, Linux Mint
+- **Containers:** Podman, rootless workloads, service account isolation
+- **Security:** SELinux, firewalld, vulnerability assessment and patch management
+- **Networking:** Cloudflare Tunnel, DNS, TLS and secure remote access
+- **Infrastructure:** systemd, LVM, XFS, Btrfs and AMP
+- **Development:** Git, GitHub, static web development and automated deployments
+
+### Current projects
+
+- Maintaining and expanding CryptidWorks infrastructure.
+- Documenting real troubleshooting and security assessments.
+- Developing proposed improvements to open-source deployment templates.
+- Exploring infrastructure automation, monitoring and disaster recovery.
+
+### Career interests
+
+Open to remote opportunities in Linux administration, infrastructure support, NOC operations and technical support.
+
+---
+
+*Built to learn. Engineered to run.*
